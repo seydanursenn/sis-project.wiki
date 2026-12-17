@@ -8,15 +8,15 @@ In this Wiki, I will explain how I developed the project, how the different part
 
 ## Contents
 
-- Project Overview
-- System Architecture
-- Database Design
-- CRUD Operations
-- Input Validation and Logging
-- Docker Setup
-- Bash Scripts
-- Testing and CI
-- Development Progress
+- [Project Overview](Project-Overview)
+- [System Architecture](System-Architecture)
+- [Database Design](Database-Design)
+- [CRUD Operations](CRUD-Operations)
+- [Input Validation and Logging](Input-Validation-and-Logging)
+- [Docker Setup](Docker-Setup)
+- [Bash Scripts](Bash-Scripts)
+- [Testing and CI](Testing-and-CI)
+- [Development Progress](Development-Progress)
 
 ## Project Links
 
